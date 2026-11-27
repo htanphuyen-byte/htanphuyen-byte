@@ -1,9 +1,9 @@
 <img align="right" width="64" src="https://github.com/htanphuyen-byte.png" />
 
 <h2 align="center">Hi 👋, I'm WeiZhang</h2>
-<h3 align="center">Developer from Vietnam 🇻🇳</h3>
+<h3 align="center">Chill Guy </h3>
 
-> ✍ Software developer / Student. I build things with **TypeScript**, **C#** and more.
+> Student. I build things with **JAVE**, **C--** and more.
 
 ![](https://komarev.com/ghpvc/?username=htanphuyen-byte&style=flat-square)
 
@@ -17,9 +17,9 @@ Mô tả ngắn gọn về dự án tâm đắc nhất của bạn hoặc một 
 
 ### Recent updates
 
-- [Tên dự án / bài viết 1](https://github.com/htanphuyen-byte)
-- [Tên dự án / bài viết 2](https://github.com/htanphuyen-byte)
-- [Tên dự án / bài viết 3](https://github.com/htanphuyen-byte)
+- [Dự Án Ma]
+- [Dự Án Code Ra Con Ma]
+- [Dự Án Code Ra Con Ma Biết Bơi]
 
 ## 🛠 Working with
 
