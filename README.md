@@ -1,6 +1,6 @@
 <img align="right" width="64" src="https://github.com/htanphuyen-byte.png" />
 
-<h2 align="center">Hi 👋, I'm WeiZhangUwU</h2>
+<h2 align="center">Hi 👋, I'm WeiZhang</h2>
 <h3 align="center">Developer from Vietnam 🇻🇳</h3>
 
 > ✍ Software developer / Student. I build things with **TypeScript**, **C#** and more.
