@@ -1,4 +1,4 @@
-<img align="right" width="64" src="https://github.com/htanphuyen-byte.png" />
+<img align="right" width="64" src="https://github.com/htanphuyen-byte.png?v=2" />
 
 <h2 align="center">Hi 👋, I'm WeiZhangUwU</h2>
 <h3 align="center">Developer from Vietnam 🇻🇳</h3>
@@ -43,38 +43,3 @@ Mô tả ngắn gọn về dự án tâm đắc nhất của bạn hoặc một 
   <img src="https://img.icons8.com/color/48/000000/dart.png" alt="Dart" title="Dart" />
   <img src="https://img.icons8.com/color/48/000000/angularjs.png" alt="Angular" title="Angular" />
   <img src="https://img.icons8.com/color/48/000000/microsoft-sql-server.png" alt="SQL Server" title="SQL Server" />
-  <img src="https://img.icons8.com/color/48/000000/postgreesql.png" alt="PostgreSQL" title="PostgreSQL" />
-  <img src="https://img.icons8.com/color/48/000000/mysql-logo.png" alt="MySQL" title="MySQL" />
-  <img src="https://img.icons8.com/color/48/000000/mongodb.png" alt="MongoDB" title="MongoDB" />
-  <img src="https://img.icons8.com/color/48/000000/redis.png" alt="Redis" title="Redis" />
-  <img src="https://img.icons8.com/color/48/000000/docker.png" alt="Docker" title="Docker" />
-  <img src="https://img.icons8.com/color/48/000000/nginx.png" alt="Nginx" title="Nginx" />
-  <img src="https://img.icons8.com/color/48/000000/git.png" alt="Git" title="Git" />
-</p>
-
-## 📫 How to reach me
-
-<p align="center">
-  <a href="https://www.tiktok.com/@weizhang_1505" title="TikTok">
-    <img src="https://img.icons8.com/color/48/000000/tiktok--v1.png" alt="TikTok" />
-  </a>
-  <a href="https://www.facebook.com/hong.tan.597336" title="Facebook">
-    <img src="https://img.icons8.com/fluent/48/000000/facebook-new.png" alt="Facebook" />
-  </a>
-  <a href="https://github.com/htanphuyen-byte" title="GitHub">
-    <img src="https://img.icons8.com/fluent/48/000000/github.png" alt="GitHub" />
-  </a>
-  <a href="mailto:htan.phuyen@gmail.com" title="Email">
-    <img src="https://img.icons8.com/fluent/48/000000/mailing.png" alt="Email" />
-  </a>
-</p>
-
-<details>
-<summary>📜 Certificates</summary>
-
-<br />
-
-- [![BADGE](https://img.shields.io/badge/-COURSERA-green) Tên chứng chỉ 1](https://link-chung-chi-1)
-- [![BADGE](https://img.shields.io/badge/-KAGGLE-blue) Tên chứng chỉ 2](https://link-chung-chi-2)
-
-</details>
