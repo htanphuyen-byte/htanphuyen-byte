@@ -1,7 +1,7 @@
 <img align="right" width="64" src="https://github.com/htanphuyen-byte.png?v=2" />
 
-<h2 align="center">Hi 👋, I'm WeiZhangUwU</h2>
-<h3 align="center">Developer from Vietnam 🇻🇳</h3>
+<h2 align="center">Hi 👋, I'm  Gay</h2>
+<h3 align="center">Vibe of The Code PHUYEN</h3>
 
 > ✍ Software developer / Student. I build things with **TypeScript**, **C#** and more.
 
@@ -9,17 +9,15 @@
 
 ## 📝 About me / Featured
 
-Giới thiệu ngắn về định hướng, sở thích code hoặc blog cá nhân của bạn ở đây.
+Specialist in turning coffee into bugs, and bugs into... features
+If the code works, don't ask why. If it doesn't, don't ask me
+I don't write bugs, I just create unexpected challenges for the QA/Tester team
+
 
 ### 🚀 Highlight Project
 
-Mô tả ngắn gọn về dự án tâm đắc nhất của bạn hoặc một mục bạn muốn làm nổi bật.
+Finding the secrets others try to hide
 
-### Recent updates
-
-- [Tên dự án / bài viết 1](https://github.com/htanphuyen-byte)
-- [Tên dự án / bài viết 2](https://github.com/htanphuyen-byte)
-- [Tên dự án / bài viết 3](https://github.com/htanphuyen-byte)
 
 ## 🛠 Working with
 
