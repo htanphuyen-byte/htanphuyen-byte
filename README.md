@@ -1,4 +1,6 @@
-<img align="right" width="64" src="https://github.com/htanphuyen-byte.png?v=2" />
+<p align="center">
+  <img width="72" src="https://github.com/htanphuyen-byte.png?v=2" />
+</p>
 
 <h2 align="center">Hi 👋, I'm  Gay</h2>
 <h3 align="center">Vibe of The Code PHUYEN</h3>
